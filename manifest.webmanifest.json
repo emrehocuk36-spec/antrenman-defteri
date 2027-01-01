@@ -1,0 +1,10 @@
+{
+  "name": "Antrenman Defteri",
+  "short_name": "Antrenman",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eaf0f2",
+  "theme_color": "#1763b8",
+  "lang": "tr"
+}
